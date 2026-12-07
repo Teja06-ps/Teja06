@@ -1,6 +1,6 @@
 # Hi, I'm Sai Tejaswini 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Sai%20Tejaswini&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=ML%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Sai Tejaswini banner"/>
+<img src="assets/banner.svg" alt="Sai Tejaswini banner" width="100%"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2C5364&center=true&vCenter=true&width=520&lines=ML+and+Computer+Vision;Python+and+FastAPI+backends;Voice-first+multilingual+apps;Open+to+remote+and+freelance+work" alt="Typing animation"/>
