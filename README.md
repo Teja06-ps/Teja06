@@ -113,6 +113,12 @@ within a second of drowsiness starting.
 **Tools:** Git · Streamlit · VS Code
 **Learning now:** PyTorch and TensorFlow, plus testing and CI for my projects
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Teja06-ps/Teja06-ps/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Teja06-ps/Teja06-ps/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Teja06-ps/Teja06-ps/output/github-snake.svg" />
+</picture>
+
 ## Let's talk
 
 📧 saitejashwinidarapureddy@gmail.com
@@ -123,8 +129,3 @@ to fix and your timeline.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer" width="100%" alt=""/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Teja06-ps/Teja06-ps/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Teja06-ps/Teja06-ps/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Teja06-ps/Teja06-ps/output/github-snake.svg" />
-</picture>
