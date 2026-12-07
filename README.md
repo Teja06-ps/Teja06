@@ -2,6 +2,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Sai%20Tejaswini&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=ML%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Sai Tejaswini banner"/>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2C5364&center=true&vCenter=true&width=520&lines=ML+and+Computer+Vision;Python+and+FastAPI+backends;Voice-first+multilingual+apps;Open+to+remote+and+freelance+work" alt="Typing animation"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20%26%20Freelance-2ea44f?style=for-the-badge" alt="Open to remote and freelance"/>
+  <a href="mailto:saitejashwinidarapureddy@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/darapureddy-saitejaswini-569303402"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+</p>
 
 I'm a student who builds software that listens, sees and predicts. My
 favorite recent project is a voice assistant that understands invoice
