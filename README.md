@@ -14,7 +14,7 @@
 
 ## 🛠️ Toolbox
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,ts,fastapi,nextjs,prisma,sqlite,opencv,sklearn,pandas,numpy,git,vscode&perline=7" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=python,java,c,fastapi,nsqlite,opencv,sklearn,pandas,numpy,git,vscode&perline=7" alt="Tech stack"/>
 </p>
 
 I'm a student who builds software that listens, sees and predicts. My
