@@ -1,5 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Sai%20Tejaswini&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=ML%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Sai Tejaswini banner"/>
 # Hi, I'm Sai Tejaswini 👋
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Sai%20Tejaswini&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=ML%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Sai Tejaswini banner"/>
 
 I'm a student who builds software that listens, sees and predicts. My
 favorite recent project is a voice assistant that understands invoice
@@ -69,3 +70,5 @@ within a second of drowsiness starting.
 
 Have a small ML or automation problem? Message me with what you're trying
 to fix and your timeline.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer" width="100%" alt=""/>
