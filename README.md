@@ -122,3 +122,9 @@ Have a small ML or automation problem? Message me with what you're trying
 to fix and your timeline.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer" width="100%" alt=""/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Teja06-ps/Teja06-ps/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Teja06-ps/Teja06-ps/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Teja06-ps/Teja06-ps/output/github-snake.svg" />
+</picture>
