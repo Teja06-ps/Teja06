@@ -12,6 +12,11 @@
   <a href="https://www.linkedin.com/in/darapureddy-saitejaswini-569303402"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 </p>
 
+## 🛠️ Toolbox
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,ts,fastapi,nextjs,prisma,sqlite,opencv,sklearn,pandas,numpy,git,vscode&perline=7" alt="Tech stack"/>
+</p>
+
 I'm a student who builds software that listens, sees and predicts. My
 favorite recent project is a voice assistant that understands invoice
 requests in Hindi, Telugu, Tamil and English, and never writes anything
@@ -65,7 +70,42 @@ within a second of drowsiness starting.
 - **[Cloud Pocket](https://github.com/Teja06-ps/cloud-pocket):** ‹application for securely preserving, organizing, and revisiting your digital memories as interactive digital flipbooks rather than ordinary file grids.›
 - **[AI-Predicted Cooling Water Life Extension System](https://github.com/Teja06-ps/AI-Predicted-Cooling-Water-Life-Extension-System):** ‹Predicts the remaining useful life and reuse suitability of cooling water by analyzing real-time TDS, turbidity, and temperature readings using a Machine Learning model.›
 
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Teja06-ps/Voice-API-Concierge">
+        <img src="assets/voice-concierge.gif" alt="Voice API Concierge demo" width="100%"/>
+      </a>
+      <h3>🎙️ Voice API Concierge</h3>
+      <p>Multilingual voice assistant that creates invoices and appointments, and only saves after you confirm.</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white" alt="Prisma"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Teja06-ps/YOUR-VIRTUAL-MOUSE-REPO">
+        <img src="assets/virtual-mouse.gif" alt="Virtual Mouse demo" width="100%"/>
+      </a>
+      <h3>🖱️ Virtual Mouse</h3>
+      <p>Control the cursor with your hand. Tracks 21 landmarks in real time.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV"/>
+    </td>
+  </tr>
+</table>
+
 ## Toolbox
+
+<details>
+<summary><b>More about me</b></summary>
+
+- 🌱 Learning PyTorch and TensorFlow
+- 🗣️ Telugu, Hindi, English, Tamil
+- 🎓 B.Tech, AI & Data Science
+
+</details>
 
 **Languages:** Python · Java · TypeScript · C
 **Backend and data:** FastAPI · SQL · Prisma · Pandas · NumPy
