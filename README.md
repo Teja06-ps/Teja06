@@ -1,0 +1,70 @@
+# Hi, I'm Sai Tejaswini 👋
+
+I'm a student who builds software that listens, sees and predicts. My
+favorite recent project is a voice assistant that understands invoice
+requests in Hindi, Telugu, Tamil and English, and never writes anything
+until you've confirmed it.
+
+I'm looking for **remote roles and freelance projects** in Python, ML and
+full-stack development.
+
+## What I can build for you
+
+- **Python and FastAPI backends:** clean APIs with proper validation
+- **ML and computer-vision prototypes:** OpenCV, MediaPipe, scikit-learn, Pandas
+- **Full-stack tools:** TypeScript, Next.js, Prisma and SQLite
+- **Multilingual and voice-first features:** built for Indian users, not just English
+
+## Featured project
+
+### 🎙️ [Voice API Concierge](https://github.com/Teja06-ps/Voice-API-Concierge)
+A local voice and text assistant for service businesses. Say or type
+"Create an invoice for Rahul for ₹2,500 due Friday" in English, Hindi,
+Telugu or Tamil, and it:
+
+- understands the request and shows the extracted details for review
+- only saves after you confirm
+- keeps an audit trail of every action
+- stores everything locally in SQLite, with no login or cloud needed
+
+`TypeScript · Next.js · Prisma · SQLite · OpenAPI · optional LLM parsing`
+
+
+## Computer-vision projects
+
+### 🖱️ Virtual Mouse with Hand Gestures
+Control your cursor without touching a mouse. It tracks 21 hand landmarks in
+real time through the webcam, and your hand movements become cursor
+movement, clicks and scrolling. About 95% gesture accuracy in my testing.
+
+`Python · OpenCV · MediaPipe`
+<!-- add repo link: [Code](https://github.com/Teja06-ps/‹virtual-mouse-›) -->
+
+### 😴 Driver Drowsiness Detection
+Watches the driver's eyes through the camera and measures the Eye Aspect
+Ratio (EAR). When the eyes stay closed too long, it sounds an audio alert
+within a second of drowsiness starting.
+
+`Python · OpenCV · dlib · SciPy`
+<!-- add repo link: [Code](https://github.com/Teja06-ps/Drowsiness-Detection) -->
+
+## More projects
+
+- **[Cloud Pocket](https://github.com/Teja06-ps/cloud-pocket):** ‹application for securely preserving, organizing, and revisiting your digital memories as interactive digital flipbooks rather than ordinary file grids.›
+- **[AI-Predicted Cooling Water Life Extension System](https://github.com/Teja06-ps/AI-Predicted-Cooling-Water-Life-Extension-System):** ‹Predicts the remaining useful life and reuse suitability of cooling water by analyzing real-time TDS, turbidity, and temperature readings using a Machine Learning model.›
+
+## Toolbox
+
+**Languages:** Python · Java · TypeScript · C
+**Backend and data:** FastAPI · SQL · Prisma · Pandas · NumPy
+**ML and vision:** scikit-learn · OpenCV · MediaPipe
+**Tools:** Git · Streamlit · VS Code
+**Learning now:** PyTorch and TensorFlow, plus testing and CI for my projects
+
+## Let's talk
+
+📧 saitejashwinidarapureddy@gmail.com
+💼 [LinkedIn](https://www.linkedin.com/in/darapureddy-saitejaswini-569303402)
+
+Have a small ML or automation problem? Message me with what you're trying
+to fix and your timeline.
